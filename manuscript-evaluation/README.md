@@ -8,7 +8,7 @@
 python audit_refinement.py original.png evaluated.png
 ```
 
-For Figures 4–6, run \`python plot_figures4_to_6.py ORIGINAL_FIGURE_DIR OUTPUT_DIR\` with PyMuPDF, NumPy, Pillow and Matplotlib installed. The input directory must contain the original author artwork (\`structure.pdf\`, \`GMA_5.pdf\` and \`GMA_6.pdf\`). The script reads the original image panels and vector marks. The two unmodified ResNet labels 0.999231 and 0.999239 for the third image in Figure 5 are present in the original source artwork.
+For Figures 4–6, run `python plot_figures4_to_6.py ORIGINAL_FIGURE_DIR OUTPUT_DIR` with PyMuPDF, NumPy, Pillow and Matplotlib installed. The input directory must contain the original author artwork (`structure.pdf`, `GMA_5.pdf` and `GMA_6.pdf`). The script reads the original image panels and vector marks. The two unmodified ResNet labels 0.999231 and 0.999239 for the third image in Figure 5 are present in the original source artwork.
 
 ## Experimental protocol and archived scripts
 

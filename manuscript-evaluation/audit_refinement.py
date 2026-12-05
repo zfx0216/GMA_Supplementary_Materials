@@ -1,4 +1,5 @@
 """Audit two saved RGB images in the paper's [0, 255] pixel space."""
+
 import argparse
 import json
 
@@ -9,7 +10,9 @@ from PIL import Image
 def read_rgb(path):
     with Image.open(path) as image:
         if image.mode != "RGB":
-            raise ValueError(f"{path} is {image.mode}. The metrics require an 8-bit RGB image.")
+            raise ValueError(
+                f"{path} is {image.mode}. The metrics require an 8-bit RGB image."
+            )
         return np.asarray(image, dtype=np.int16)
 
 
@@ -44,7 +47,8 @@ def main():
     result = measure(args.original, args.evaluated)
     if has_labels:
         result["classification_criterion_met"] = (
-            args.evaluated_label == args.target_label if args.target_label is not None
+            args.evaluated_label == args.target_label
+            if args.target_label is not None
             else args.evaluated_label != args.original_label
         )
     print(json.dumps(result, indent=2))
